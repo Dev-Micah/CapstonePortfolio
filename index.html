@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micah Ole Atemba Nyabuto | IGS 4202 Capstone Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Header -->
+    <header id="home" class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h1>Micah Ole Atemba Nyabuto | C027-01-0799/2022</h1>
+                <p class="subtitle">IGS 4202 – Critical Thinking & Communication Skills</p>
+                <p class="subtitle">BSc Business Information Technology | Year 4 Semester 2</p>
+                <div class="course-badge">
+                    <span class="badge">CAPSTONE PROJECT 2 PORTFOLIO</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+     <!-- Replace your current navigation with this -->
+<nav class="fixed-nav">
+    <div class="nav-container">
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-list" id="navList">
+            <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> <span>Home</span></a></li>
+            <li><a href="#cv" class="nav-link"><i class="fas fa-file-alt"></i> <span>CV</span></a></li>
+            <li><a href="#autobiography" class="nav-link"><i class="fas fa-book"></i> <span>Autobiography</span></a></li>
+            <li><a href="#innovation" class="nav-link"><i class="fas fa-lightbulb"></i> <span>Innovation</span></a></li>
+            <li><a href="#culture" class="nav-link"><i class="fas fa-globe-africa"></i> <span>African Culture</span></a></li>
+            <li><a href="#challenge" class="nav-link"><i class="fas fa-exclamation-triangle"></i> <span>Modern Challenges</span></a></li>
+            <li><a href="#photo" class="nav-link"><i class="fas fa-camera"></i> <span>Photo Essay</span></a></li>
+            <li><a href="#online" class="nav-link"><i class="fas fa-users"></i> <span>Online Presence</span></a></li>
+        </ul>
+    </div>
+</nav>
+    <!-- Main Content -->
+    <main>
+        <!-- CV Section -->
+        <section id="cv" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-file-alt"></i> Item 1: Multilingual Resume</h2>
+                    <p class="section-subtitle">An up-to-date resume in Kiswahili, English, and one indigenous African language</p>
+                    <div class="mark-display">8 Marks</div>
+                </div>
+                
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">English CV</h3>
+                        <p class="file-desc">Professional curriculum vitae showcasing academic achievements and work experience in English.</p>
+                        <button class="view-btn" onclick="showPDF('assets/MICAH NYABUTO CV.pdf', 'English Curriculum Vitae')">
+                            <i class="fas fa-eye"></i> View PDF
+                        </button>
+                    </div>
+                    
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">Wasifu wa Kiswahili</h3>
+                        <p class="file-desc">Wasifu wa kitaaluma unaoonyesha mafanikio ya kielimu na uzoefu wa kazi kwa lugha ya Kiswahili.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Kiswahili Cv.pdf', 'Wasifu wa Kiswahili')">
+                            <i class="fas fa-eye"></i> Angalia PDF
+                        </button>
+                    </div>
+                    
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">Esivi Yekegusii</h3>
+                        <p class="file-desc">Esivi yekegusii erikire ase elugha ya gusii.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Kikisii CV.pdf', 'Esivi yekegusii')">
+                            <i class="fas fa-eye"></i> Esivi PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Autobiography Section -->
+        <section id="autobiography" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-book"></i> Item 2 & 3: Autobiography</h2>
+                    <p class="section-subtitle">Autobiographical essay and presentation</p>
+                    <div class="mark-display">27 Marks</div>
+                </div>
+                
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">Autobiography Essay</h3>
+                        <p class="file-desc">A comprehensive autobiographical essay documenting personal and academic journey.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Autobiography Essay.pdf', 'Autobiographical Essay')">
+                            <i class="fas fa-eye"></i> View PDF
+                        </button>
+                    </div>
+
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">Autobiography Presentation</h3>
+                        <p class="file-desc">Presentation slides for the autobiographical essay.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Autobiography Essay Presentation.pdf', 'Autobiography Presentation')">
+                            <i class="fas fa-eye"></i> View PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Innovation Section -->
+        <section id="innovation" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-lightbulb"></i> Item 4 & 5: Innovation Project</h2>
+                    <p class="section-subtitle">Kienyeji Diet Ai and Android innovation projects</p>
+                    <div class="mark-display">20 Marks</div>
+                </div>
+                
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-powerpoint file-icon"></i>
+                        <h3 class="file-title">Presentation Slides</h3>
+                        <p class="file-desc">PowerPoint presentation outlining the innovation projects.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Innovation Video Presentation.pdf', 'Innovation Presentation')">
+                            <i class="fas fa-eye"></i> View Presentation
+                        </button>
+                    </div>
+                    
+                    <div class="file-card">
+                        <i class="fas fa-file-alt file-icon"></i>
+                        <h3 class="file-title">Abstract Document</h3>
+                        <p class="file-desc">Abstract in English, Kiswahili, and Kikisii explaining the innovation.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Innovation Video Abstract (1).pdf', 'Innovation Video Abstract')">
+                            <i class="fas fa-eye"></i> View Abstract
+                        </button>
+                    </div>
+                </div>
+                <div class="video-container ultra-minimal">
+                    <h3><i class="fas fa-video"></i> Innovation Video</h3>
+                      <a href="https://drive.google.com/file/d/1EO71iRx5sPTRVoQgB8YgVujArgaILuUB/view?usp=drive_link" class="minimal-link" target="_blank">
+                <div class="link-inner">
+                    <i class="fas fa-play"></i>
+                    <span>Kienyeji Diet and Android innovation projects (20 min)</span>
+                   <i class="fas fa-external-link-alt"></i>
+                </div>
+                       </a>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- African Culture Section -->
+        <section id="culture" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-globe-africa"></i> Item 6 & 7: African Culture</h2>
+                    <p class="section-subtitle">Traditional african music and dance</p>
+                    <div class="mark-display">20 Marks</div>
+                </div>
+        
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-alt file-icon"></i>
+                        <h3 class="file-title">Cultural Abstract</h3>
+                        <p class="file-desc">Abstract in three languages discussing African cultural importance.</p>
+                        <button class="view-btn" onclick="showPDF('assets/African Culture Abstract (1).pdf', 'African Cultural Abstract')">
+                            <i class="fas fa-eye"></i> View Abstract
+                        </button>
+                    </div>
+                    
+                    <div class="file-card">
+                        <i class="fas fa-file-powerpoint file-icon"></i>
+                        <h3 class="file-title">Culture Presentation</h3>
+                        <p class="file-desc">Slides on African culture and gender awareness.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Africa Culture Presentation.pdf', 'Cultural Presentation')">
+                            <i class="fas fa-eye"></i> View Slides
+                        </button>
+                    </div>
+                </div>
+                <div class="video-container ultra-minimal">
+                    <h3><i class="fas fa-video"></i> African Culture  Video</h3>
+                      <a href="https://drive.google.com/file/d/1iLo76c4tMIcWjOVr3QdOB8QH3yn32235/view?usp=sharing" class="minimal-link" target="_blank">
+                <div class="link-inner">
+                    <i class="fas fa-play"></i>
+                    <span>African Culture Video</span>
+                   <i class="fas fa-external-link-alt"></i>
+                </div>
+                       </a>
+                </div>
+                </div>
+            </div>
+                
+        </section>
+
+        <!-- Modern Challenges Section -->
+        <section id="challenge" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-exclamation-triangle"></i> Item 8: Modern Challenges</h2>
+                    <p class="section-subtitle">Youth Unemployment Challenges and proposed solutions</p>
+                    <div class="mark-display">10 Marks</div>
+                </div>
+                
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-alt file-icon"></i>
+                        <h3 class="file-title">Challenges Facing Modern Society</h3>
+                        <p class="file-desc">Analysis of major challenges facing modern society with proposed solutions.</p>
+                        <button class="view-btn" onclick="showPDF('assets/Challenges facing modern society abstract.pdf', 'Modern Challenges Abstract')">
+                            <i class="fas fa-eye"></i> View PDF
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="video-container ultra-minimal">
+                    <h3><i class="fas fa-video"></i> Challenges Facing Modern Society </h3>
+                      <a href="https://drive.google.com/file/d/1Tc4Pf0wj04cbTpyLym1zw0Kroac_oaE7/view?usp=sharing" class="minimal-link" target="_blank">
+                <div class="link-inner">
+                    <i class="fas fa-play"></i>
+                    <span>Click to check the video</span>
+                   <i class="fas fa-external-link-alt"></i>
+                </div>
+                       </a>
+                </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Photo Essay Section -->
+        <section id="photo" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-camera"></i> Item 9: Photographic Essay</h2>
+                    <p class="section-subtitle">Visual documentation of important issues in African communities</p>
+                    <div class="mark-display">10 Marks</div>
+                </div>
+                
+                <div class="file-grid">
+                    <div class="file-card">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <h3 class="file-title">Photographic Essay</h3>
+                        <p class="file-desc">Bridging the Gap: Digital Health for Remote Communities</p>
+                        <button class="view-btn" onclick="showPDF('assets/Photographic essay.pdf', 'Photographic Essay')">
+                            <i class="fas fa-eye"></i> View PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Online Presence Section -->
+        <section id="online" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fas fa-users"></i> Item 10: Online Presence</h2>
+                    <p class="section-subtitle">Professional online profiles across five platforms</p>
+                    <div class="mark-display">5 Marks</div>
+                </div>
+                
+                <div class="online-grid">
+                    <a href="https://www.linkedin.com/in/micah-nyabuto-90299a304/" target="_blank" class="online-card">
+                        <i class="fab fa-linkedin online-icon linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p>Professional Network</p>
+                    </a>
+                    
+                    <a href="https://github.com/Dev-Micah" target="_blank" class="online-card">
+                        <i class="fab fa-github online-icon github"></i>
+                        <h3>GitHub</h3>
+                        <p>Code Portfolio</p>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/micahmicoz" target="_blank" class="online-card">
+                        <i class="fab fa-instagram online-icon instagram"></i>
+                        <h3>Instagram</h3>
+                        <p>Visual Portfolio</p>
+                    </a>
+                    
+                    <a href="https://wa.me/254796193655" target="_blank" class="online-card">
+                        <i class="fab fa-whatsapp online-icon whatsapp"></i>
+                        <h3>WhatsApp</h3>
+                        <p>Professional Contact</p>
+                    </a>
+
+                    <a href="https://x.com/nyabuto_micah" target="_blank" class="online-card">
+                        <i class="fab fa-twitter fa-lg"></i>
+                        <h3>X (Twitter)</h3>
+                        <p>Social Networking</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Micah Ole Atemba Nyabuto</h3>
+                    <p>IGS 4202 Capstone Portfolio</p>
+                    <p>BSc Business Information Technology | Year 4 Semester 2</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#cv">CV</a>
+                    <a href="#autobiography">Autobiography</a>
+                    <a href="#innovation">Innovation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Micah Ole Atemba Nyabuto. This portfolio is part of IGS 4202 Critical Thinking and Communication Skills requirements.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
